@@ -1,6 +1,7 @@
 * [Home](https://github.com/ibarbech/learnbot/wiki)
 * [Learnbot 2.0](https://github.com/ibarbech/learnbot/wiki/Learnbot-2.0)
   * [Create a LearnBot](https://github.com/ibarbech/learnbot/wiki/Create-a-LearnBot)
+  * [Installation and assembly](https://github.com/ibarbech/learnbot/wiki/Installation-and-assembly-manual)
   * Install
     * [Install on your PC](https://github.com/ibarbech/learnbot/wiki/Install-on-your-PC)
     * [Install on your Learnbot](https://github.com/ibarbech/learnbot/wiki/Install-on-your-Learnbot)
