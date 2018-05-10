@@ -3,7 +3,7 @@
 
 The first step to install Learnbot is to connect the PiTFT screen using the pins 4 (5V),12(GPIO 18),15(GPIO 22),16(GPIO 23),17(3.3V),19(GPIO 10),20(GND),21(GPIO 9),22(GPIO 25),24(GPIO 8) which are the minimum necessary pins to operate the screen correctly.
 
-![Connection scheme](https://github.com/ibarbech/learnbot/blob/version-2/img/screen-raspberry.jpg "Connection scheme")
+![Connection scheme](https://github.com/robocomp/learnbot/blob/version-2/img/screen-raspberry.jpg "Connection scheme")
 
 Then download the version of Raspbian Jessie that runs the screen from this [link](https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install) in our computer and and transfer it to the micro-SD card using Etcher [download here](https://etcher.io/) in which we will only have to select the previously downloaded Raspbian img file, select the drive (the card) and click on flash. Now you have the micro-SD card ready to connect to Raspberry and load the OS correctly.
 
@@ -14,20 +14,20 @@ The next step is to turn on Raspberry and expand the file system for it, open a 
   (expand filesystem)
   sudo reboot
   ```
-  
-Here are some necessary settings and some tips that will be needed to make learnbot work properly so if you have already made the assembly of Learnbot 2.0 you will realize that when you turn on the screen it shows everything 
+
+Here are some necessary settings and some tips that will be needed to make learnbot work properly so if you have already made the assembly of Learnbot 2.0 you will realize that when you turn on the screen it shows everything
 in reverse so we will need to turn the screen 180 degrees for them to type in the terminal (Cntrl+alt+t to open a terminal):
 ```
-sudo nano /boot/config.txt 
+sudo nano /boot/config.txt
 ```
 Locate the line in the file:
 ```
 dtoverlay=pitft28r,rotate=90,speed=62000000,fps=25
 ```
-And we replace _"rotate = 90"_ by _"rotate = 270"_ to rotate the screen 180 degrees. Press Cntrl + X, then Y and finally Enter to save and exit. 
+And we replace _"rotate = 90"_ by _"rotate = 270"_ to rotate the screen 180 degrees. Press Cntrl + X, then Y and finally Enter to save and exit.
 This will ensure that the screen is displayed correctly.
 
-It is very likely that during the installation of Learnbot2.0 you will want to use the HDMI port to view the contents on a 
+It is very likely that during the installation of Learnbot2.0 you will want to use the HDMI port to view the contents on a
 larger screen so you should do the following:
 
 Open a terminal(Cntrl+alt+t to open a terminal) and type:
