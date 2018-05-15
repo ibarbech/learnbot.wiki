@@ -9,6 +9,7 @@
     * [Run LearnBlock](https://github.com/robocomp/learnbot/wiki/Run-LearnBlock)
     * [Save and Open project](https://github.com/robocomp/learnbot/wiki/Save-and-Open-project)
     * [Add block with a Number or-String](https://github.com/robocomp/learnbot/wiki/Add-block-with-a-Number-or-String)
+    * [Use of variables](https://github.com/robocomp/learnbot/wiki/Use-of-variables)
   * Examples
     * [Simple program](https://github.com/robocomp/learnbot/wiki/Simple-program-2.0)
     * [Event program](https://github.com/robocomp/learnbot/wiki/Event-program-2.0)
