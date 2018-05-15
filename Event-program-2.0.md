@@ -10,7 +10,7 @@ Below is shown how you can create this type of programs.
 In folder __learnbot_dsl/learnbotCode/examples/__ there are some examples.
 We can open the example __follow_red_line_with_events.blockProject__ with the Learnblock program .
 
-![Example follow red line with events](https://github.com/robocomp/learnbot/blob/version-2/img/follow_red_line_with_events_en.png)
+![Example follow red line with events](https://github.com/ibarbech/learnbot/blob/version-2/img/follow_red_line_with_events_en.png)
 
 In order to execute this example you should check the checkbox __Used Events__.
 
@@ -49,7 +49,7 @@ There are two type of blocks:
 
 This type need a condition and when condition is __true__ the block is activated.
 
-![Imagen block8](https://github.com/robocomp/learnbot/blob/version-2/img/block8.png)
+![Imagen block8](https://github.com/ibarbech/learnbot/blob/version-2/img/block8.png)
 
 
 #### block10
@@ -57,6 +57,6 @@ This type need a condition and when condition is __true__ the block is activated
 This type have two functions __Activate nameWhen__ and __Deactivate nameWhen__ for active and deactivate the block.
 
 
-![Imagen block10](https://github.com/robocomp/learnbot/blob/version-2/img/block10.png)
+![Imagen block10](https://github.com/ibarbech/learnbot/blob/version-2/img/block10.png)
 
 Both have a variable with its own the time of execution. It is restartes when the block is deactivated and its value is 0.

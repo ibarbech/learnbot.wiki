@@ -37,7 +37,7 @@ Learnbot's project use the simulator of Robocomp, thus you should install the pr
 Clone this repository in the path /home/robocomp/robocomp/components/
 
     $ cd /home/robocomp/robocomp/components/
-    $ git clone https://github.com/robocomp/learnbot
+    $ git clone https://github.com/ibarbech/learnbot
     $ git checkout version-2
 
 

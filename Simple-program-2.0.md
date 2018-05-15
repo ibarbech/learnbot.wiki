@@ -12,7 +12,7 @@ Below is shown how you can create this type of programs.
 
 In folder __learnbot_dsl/learnbotCode/examples/__ there are some examples. We can open the example __follow_red_line.blockProject__ with the program Learnblock.
 
-![Program for the LearnBot follow the red lines](https://github.com/robocomp/learnbot/blob/version-2/img/follow_red_line.png)
+![Program for the LearnBot follow the red lines](https://github.com/ibarbech/learnbot/blob/version-2/img/follow_red_line.png)
 
 In order to execute this example you shouldn't check the checkbox __Used Events__.
 
