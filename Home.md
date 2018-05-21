@@ -17,11 +17,6 @@ The mains aims of the project are the follows:
     * Robotics.
     * Languages.
     * Physics.
-    
-
-# Manuals Learnbot!
-1. [Documentation](/doc/learnbot02/README.md)
-2. Enjoy!
 
 # Citting
 1. Code2bot: Una propuesta de comunidad de aprendizaje de la programación basada en robots. JM Haut, N García, M Paoletti, P Bustos. XXIII Jornadas de Tecnologías Educativas, JUTE. Badajoz, 2015.
