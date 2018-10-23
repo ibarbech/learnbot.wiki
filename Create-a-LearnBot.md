@@ -1,4 +1,5 @@
 ## Create a LearnBot yourself
+__Note__: This page is going to be updated
 
 If you want build your LearnBot you should follow the next steps:ç
 

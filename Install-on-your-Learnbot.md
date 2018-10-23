@@ -2,16 +2,13 @@
 
 For install project you should follow this steps.
 
-### Install Robocomp
+### Step 1: Install driver of motors
 
-Learnbot's project use the simulator of Robocomp, thus you should install the project Robocomp, the branch highlyunstable
+    cd ~
+    git clone https://github.com/pololu/drv8835-motor-driver-rpi.git
+    cd drv8835-motor-driver-rpi
+    sudo python setup.py install
 
-    https://github.com/robocomp/robocomp/tree/highlyunstable
+### Step 2: Install learnbot_components
 
-### Install Learnbot
-
-Clone this repository in the path /home/robocomp/robocomp/components/
-
-    $ cd /home/robocomp/robocomp/components/
-    $ git clone https://github.com/ibarbech/learnbot
-    $ git checkout version-2
+    pip3 install learnbot_components

@@ -1,4 +1,6 @@
 # Learnbot 2.0 installation and assembly manual
+__Note__: This page is going to be updated
+
 ## Raspberry Pi 3B+ and PiTFT display
 
 The first step to install Learnbot is to connect the PiTFT screen using the pins 4 (5V),12(GPIO 18),15(GPIO 22),16(GPIO 23),17(3.3V),19(GPIO 10),20(GND),21(GPIO 9),22(GPIO 25),24(GPIO 8) which are the minimum necessary pins to operate the screen correctly.
