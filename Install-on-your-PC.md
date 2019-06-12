@@ -16,6 +16,7 @@ For install apriltag you should run the follow command:
     git clone https://github.com/ibarbech/apriltag
     cd apriltag
     mkdir build
+    cd build
     cmake ..
     make -j4
     sudo make install
