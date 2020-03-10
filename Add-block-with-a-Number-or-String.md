@@ -2,4 +2,4 @@
 
 The user can create Number or String with this buttons:
 
-![Bottons for add Number or String](https://github.com/ibarbech/learnbot/blob/version-2/img/addNumberOrString.png)
+![Bottons for add Number or String](https://github.com/ibarbech/learnbot/blob/version-3/img/addNumberOrString.png)
