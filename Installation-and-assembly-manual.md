@@ -5,7 +5,7 @@ __Note__: This page is going to be updated
 
 The first step to install Learnbot is to connect the PiTFT screen using the pins 4 (5V),12(GPIO 18),15(GPIO 22),16(GPIO 23),17(3.3V),19(GPIO 10),20(GND),21(GPIO 9),22(GPIO 25),24(GPIO 8) which are the minimum necessary pins to operate the screen correctly.
 
-![Connection scheme](https://github.com/ibarbech/learnbot/blob/version-2/img/screen-raspberry.jpg "Connection scheme")
+![Connection scheme](https://github.com/ibarbech/learnbot/blob/version-3/img/screen-raspberry.jpg "Connection scheme")
 
 Then download the version of Raspbian Jessie that runs the screen from this [link](https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install) in our computer and and transfer it to the micro-SD card using Etcher [download here](https://etcher.io/) in which we will only have to select the previously downloaded Raspbian img file, select the drive (the card) and click on flash. Now you have the micro-SD card ready to connect to Raspberry and load the OS correctly.
 
